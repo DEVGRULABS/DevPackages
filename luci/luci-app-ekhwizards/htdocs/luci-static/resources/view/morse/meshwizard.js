@@ -462,7 +462,7 @@ return wizard.AbstractWizardView.extend({
 			_('Traffic Mode'),
 			_(`We recommend configuring this device as a <b>Bridge</b> All other modes are currently disabled.
 				<p>In <b>Bridge</b> mode, the non-HaLow devices obtain IP addresses from your Mesh Point.
-				The address range is within the OpenMANET HaLow network range (10.41.0.0/16).
+				The address range is within the DEVGRULABS HaLow network range (10.41.0.0/16).
 
 				<p>To create a separate network for the HaLow and the non-HaLow devices select <b>Extender</b>.
 				In which case, this device will run a DHCP server on the non-HaLow interfaces, and
