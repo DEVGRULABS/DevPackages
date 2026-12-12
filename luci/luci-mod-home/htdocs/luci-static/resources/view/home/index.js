@@ -294,7 +294,7 @@ async function startDPP(mode) {
 
 function createSystemCard(boardinfo) {
 	// Currently no nice way to get this.
-	const openmanetVersion = boardinfo.release.description.split(' ').pop().replace('OpenMANET-', '');
+	const openmanetVersion = boardinfo.release.description.split(' ').pop().replace(/^(?:OpenMANET|DEVGRULABS)-/, '');
 
 	return new Card('system', {
 		heading: _('System'),
@@ -312,7 +312,7 @@ function createSystemCard(boardinfo) {
 			]),
 			E('div', { class: 'main-counter' }, [
 				E('div', { class: 'medium-number' }, openmanetVersion),
-				E('div', { class: 'big-text' }, _('OpenMANET')),
+				E('div', { class: 'big-text' }, _('DEVGRULABS')),
 			]),
 		],
 	});
